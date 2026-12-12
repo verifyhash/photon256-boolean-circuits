@@ -1,0 +1,67 @@
+# VerifyHash Boolean Circuit (photon256_invsbox_15mask_gd4)
+# Specification: PHOTON-256 Permutation (Guo, Peyrin, & Poschmann CRYPTO 2011; Bao et al. NIST LWC PHOTON-Beetle v1.0)
+# Fused 15-mask PRESENT InvS-box (<m, S^-1(x)>, m=1..15) at GD=4, AD=2 (0 NOT)
+# Basis: strictly 2-input {AND, XOR, XNOR} (0 NOT, 0 constant-1 wire, 0 dead gates)
+# Tally: 4 inputs, 15 outputs, 51 gates, 15 AND, 19 XOR, 17 XNOR, 0 NOT
+# Depth(Gate): 4; Depth(AND): 2
+
+begin circuit photon256_invsbox_15mask_gd4
+
+Inputs: x1:x4
+Outputs: y1:y15
+Internal: t1:t36
+GateSyntax: OP OUT IN1 IN2
+begin SLP
+XOR t1 x2 x4
+XOR t2 x2 x3
+XOR t3 x1 x4
+XOR t4 x1 x3
+XOR t5 x1 x2
+AND t6 x1 x2
+AND t7 x1 x3
+AND t8 x2 x4
+XNOR t9 x3 x4
+XNOR t10 x1 t1
+XOR t11 t7 t1
+XNOR t12 t6 t7
+XOR t13 t6 t4
+XNOR y1 t4 t8
+AND t14 t5 t9
+AND t15 t3 t2
+AND t16 t10 t12
+AND t17 t1 t11
+XNOR y2 t16 t15
+XOR y4 t16 t14
+XOR y8 t17 t13
+XNOR y6 t15 t14
+XNOR t18 x2 x4
+AND t19 x3 t18
+XNOR t20 x1 x4
+AND t21 t5 t20
+XOR y7 t19 t21
+XOR t22 x3 t6
+AND t23 t20 t22
+XNOR y3 t17 t23
+XOR t24 t5 t7
+AND t25 x1 x4
+XNOR t26 t25 t2
+AND t27 t24 t26
+XNOR y5 t9 t27
+XNOR t28 t6 t8
+XOR y9 t17 t28
+XNOR y10 t23 t28
+XNOR y11 t13 t23
+AND t29 x1 t8
+XNOR t30 t29 t14
+XOR y12 x3 t30
+XNOR t31 x1 t8
+XOR y13 t30 t31
+XOR t32 x2 t25
+XNOR t33 t32 t19
+XOR y14 t17 t33
+AND t34 x1 t3
+AND t35 t2 t1
+XOR t36 t34 t35
+XOR y15 t17 t36
+end SLP
+end circuit

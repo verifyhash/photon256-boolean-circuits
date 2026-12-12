@@ -1,0 +1,28 @@
+{
+  "title": "PHOTON-256 & PHOTON-256^-1 Zero-NOT Boolean Circuits: Min-Gate 29,376g (-32.79% vs Mandal), Round-Structured AD=24 & Nibble-Factored Kraft-Optimal GD=84",
+  "upload_type": "software",
+  "description": "Fourteen verified zero-NOT {AND, XOR, XNOR} straight-line Boolean circuits (0 NOT, 0 constant-1 wire, 0 dead gates) for the 12-round 256-bit PHOTON-256 permutation and its inverse PHOTON-256^-1 (NIST LWC finalist PHOTON-Beetle core), plus standalone 32x32 MixColumnSerial (M^8) / InvMixColumnSerial (M^-8) and fused 15-mask PRESENT S-box / InvS-box circuits. Head-to-head vs Kalikinkar Mandal's UNB NIST-LWC baseline photon_perm_circ.txt (43,706g, 3,072A, 35,136X, 5,498 INV, GD=233, AD=36): photon256_min_gate achieves 29,376g (-14,330 / -32.79%, 3,072A, GD=170, AD=24); photon256_min_and_gd108 achieves 35,067g (-19.77%, 3,072A, GD=108, AD=24) via y1^y3 quadratic cancellation + Kraft-guarded M^8; photon256_gd96 achieves 36,802g (4,619A, GD=96, AD=24); and photon256_min_gd achieves the exact nibble-factored Kraft-optimal GD=84 (52,249g, 8,166A, AD=24) via 3-cubic-coset 15-mask S-box fusion. All 14 circuits pass zero-dependency verification against all 6 official NIST LWC PHOTON-Beetle-Hash KATs, Mandal's 0^256 vector, 256 random vectors, exact invertibility, exhaustive 16/16 & 32-basis proofs, BFS Kraft proof, and last-gate mutation controls.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "PHOTON-256",
+    "PHOTON-Beetle",
+    "NIST Lightweight Cryptography",
+    "Boolean circuits",
+    "PRESENT S-box",
+    "MixColumnSerial",
+    "MDS matrix",
+    "multiplicative complexity",
+    "AND-depth",
+    "Kraft bound",
+    "MPC",
+    "garbled circuits",
+    "zero-NOT"
+  ],
+  "version": "1.0.0"
+}

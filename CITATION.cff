@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these PHOTON-256 Boolean circuits, please cite this release."
+title: "PHOTON-256 & PHOTON-256^-1 Zero-NOT Boolean Circuits: Min-Gate 29,376g (-32.79% vs Mandal), Round-Structured AD=24 & Nibble-Factored Kraft-Optimal GD=84"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/photon256-boolean-circuits"
